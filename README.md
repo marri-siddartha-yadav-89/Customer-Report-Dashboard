@@ -7,6 +7,12 @@ The Customer Report Dashboard is an interactive Excel dashboard developed to ana
 
 The main objective of this project is to transform raw customer data into meaningful insights using Microsoft Excel.
 
+## 📸 Dashboard Preview
+
+Here is a preview of my Customer Report Dashboard created using Microsoft Excel.
+
+
+
 ## 🎯 Project Objectives
 - Analyze total customer calls and calling trends.
 - Track the total amount generated through customer calls.
