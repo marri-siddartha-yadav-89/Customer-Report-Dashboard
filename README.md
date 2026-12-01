@@ -11,6 +11,7 @@ The main objective of this project is to transform raw customer data into meanin
 
 Here is a preview of my Customer Report Dashboard created using Microsoft Excel.
 
+![Customer Report Dashboard]<img width="1521" height="826" alt="image" src="https://github.com/user-attachments/assets/4d87af01-bc82-40fd-bf59-91b6aed271f9" />
 
 
 ## 🎯 Project Objectives
